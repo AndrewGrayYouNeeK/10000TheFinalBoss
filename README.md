@@ -1,4 +1,4 @@
-# YouNeeK 10,000 — The Ultimate Roll
+# YouNeeK™ 10,000™ — The Ultimate Roll
 
 A YouNeeK-styled 10,000 dice game with local multiplayer, story mode, shop, and progression. Runs entirely in the browser with no external account or backend required.
 

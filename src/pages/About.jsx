@@ -12,7 +12,7 @@ export default function About() {
         <BackButton to="/" label="Back" className="mb-0" />
       </div>
       <div className="max-w-2xl mx-auto p-6">
-        <h1 className="text-3xl font-black mb-6 text-amber-400">About 10,000 — The Ultimate Roll</h1>
+        <h1 className="text-3xl font-black mb-6 text-amber-400">About YouNeeK™ 10,000™ — The Ultimate Roll</h1>
 
         <div className="space-y-4 text-slate-300 leading-relaxed text-base">
           <p>
