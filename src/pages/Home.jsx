@@ -171,15 +171,21 @@ export default function Home() {
             data-dice-obstacle
             data-dice-solid
             src={assetUrl("/assets/02645f1df_J-pkVgoLigDTfwK1sZ0Qt_3RwWpqbD.png")}
-            alt="10,000 The Ultimate Roll"
+            alt="YouNeeK™ 10,000™ — The Ultimate Roll"
             className={`object-contain mx-auto relative ${native ? "w-48 h-48" : "w-80 h-80"}`}
             style={{ filter: "drop-shadow(0 0 30px rgba(0,255,200,0.3)) drop-shadow(0 0 60px rgba(180,0,255,0.2))" }}
           />
+          <h1
+            className={`relative font-black tracking-wide ${native ? "mt-1 mb-2 text-xl" : "-mt-6 mb-1 text-3xl"}`}
+            style={{ color: "#e8fff8", textShadow: "0 0 18px rgba(0,255,200,0.5)" }}
+          >
+            YouNeeK™ 10,000™
+          </h1>
         </motion.div>
 
         {/* Glitch tagline */}
         <motion.p
-          className={`text-xs font-bold tracking-[0.35em] uppercase ${native ? "mb-4" : "mb-8"}`}
+          className={`text-xs font-bold tracking-[0.35em] uppercase ${native ? "mb-4" : "mb-5"}`}
           animate={{ opacity: [0.6, 1, 0.6] }}
           transition={{ duration: 2.5, repeat: Infinity }}
           style={{ color: "#00ffc8", textShadow: "0 0 10px rgba(0,255,200,0.6)" }}
@@ -310,7 +316,7 @@ export default function Home() {
           </div>
         </div>
 
-        <div className={`flex items-center justify-center gap-1 ${native ? "mt-4" : "mt-8"} text-xs`}
+        <div className="flex items-center justify-center gap-1 mt-4 text-xs"
           style={{ color: "rgba(0,255,200,0.3)" }}>
           <Users className="w-3 h-3" /> 2–4 players · one device
         </div>
